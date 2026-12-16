@@ -97,15 +97,15 @@ The **Grade distribution** for this course is shown below.
 | **Collaboration Policy** | The skills review and the first two computer exercises (CPX) are individual effort and no collaboration is allowed. For CPHs and CPX 3 you may collaborate on all assignments with any other cadets currently enrolled in the course. However, all your work and code must be your own. You may ask classmates generic questions like "how do you write a For Loop", but not specific code for the assignment. You cannot ask a classmate to debug your code without getting the instructors permission first. <br><br> GRs are individual efforts; no collaboration is allowed while taking these exams. All electronic devices (phones, smartwatches, computers, tablets, etc.) must be placed out of sight for the duration of the event. If any electronic device is seen during the event, the cadet will receive a zero for that effort. <br><br> Authorized resources include any material from the course site, the course Teams site, and the Mathworks website. |
 
 
-
-
-## Graded Evaluations  
-- These include the quizzes and the GRs.  Primary sources for questions include the textbook, information presented in class, handouts, and homework problems.
-
-- You must notify your instructor one lesson in advance to schedule a make-up if you anticipate missing any scheduled graded evaluation or assigment turn-in.  Schedule makeup exams or extension beforehand!
-
--  The course equation sheet will  be provided on the GRs: 
-
+## Course Website and Communication}: 
+All communication and course material is provided through a course Team.
+|  |  |  | 
+| :--- | :--- | :--- | 
+| **Course website** | [ece434](https://usafa-ece.github.io/ece434/) | has the course [schedule](schedule.md), course handouts, and course assignments. The website is being updated to the Jupyter Book format used in other DFEC courses.|
+| **Microsoft Teams** |  | The course Teams site is used for course announcements. Virtual class sessions are held in your section's Teams site when there is no in-person class. Lecture notes will be posted in the Team's channel. |
+| **Blackboard** |  | Used for the **official** grades and the assignments, like CPHs, are posted here. |
+| **Gradescope** |  | Used to grade some assignments, as directed by the blackboard assignments. |
+| **GitHub** |  | You are not required to use GitHub for this course. |
 
 
 ## Course Overview
