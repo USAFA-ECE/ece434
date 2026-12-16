@@ -60,12 +60,11 @@ The **Grade distribution** for this course is shown below.
 
 | Category                          | Prog | Final |
 |-----------------------------------|------|-------|
-| GR 1                              | 40%  | 20%   |
-| GR 2                              |      | 20%   |
-| Computer Exercises (CPX1 & 2)     | 20%  | 15%   |
-| Final Project (CPX3)              |      | 25%   |
-| Homework (CPH)                    | 20%  | 15%   |
-| Quizzes / Skills Dev-Review       | 20%  | 5%    |
+| Graded Reviews (GRs 1 and 2)      | 40%  | 25%   |
+| Computer Exercises (CPX 1, 2, and 3)     | 20%  | 30%   |
+| Homework (CPH)                    | 20%  | 10%   |
+| Quizzes / Skills Review           | 20%  | 10%   |
+| Final Exam                        |      | 25%   |
 | **Total**                         | 100% | 100%  |
 
 ## Grading Scale
@@ -82,7 +81,6 @@ The **Grade distribution** for this course is shown below.
 | **Quizzes** | Cadets who miss a lesson remain responsible for any quiz that lesson. Quizzes may be announced or not announced prior to the lesson. | 
 | **Skills Review** | There is a skill review. This will be averaged with your quiz grade |
 | **CPH** | Computer Homeworks are due at 0800 the day of your class and will not be accepted late. The CPH assignment will be posted on the ECE 434 blackboard website.  These are a combination of preflights over the reading before a lesson and homework after a lesson, and are usually online via blackboard or gradescope. A few of the CPHs require MATLAB programming. For some flexibility for extenuating circumstances, your lowest CPH grade will be dropped at prog, and the 2nd lowest for the final grade.
-<br>
 Your computer being down is not an excuse for failing to turn in the assignment. Find alternative methods (e.g., other computers). If you have a problem submitting the CPH, then send your answers to your instructor via e-mail.|
 | **Final Exam** | The Final Exam will cover all 41 lessons of the course. |
 
