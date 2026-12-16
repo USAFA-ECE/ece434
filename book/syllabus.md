@@ -4,6 +4,9 @@
 
 Welcome to ECE 434!   This course will introduce the student to the fundamentals of discrete-time signals and systems and use specific applications of digital signal processing to demonstrate these principles. The use of MATLAB is emphasized.
 
+## Course Description
+A course in digital signal processing. Topics include classical solutions to linear difference equations, the z-transform, digital filter design, quantization effects of Analog-to-Digital and Digital-to-Analog converters, frequency analysis of decimation and interpolation, discrete Fourier transform, and the fast Fourier transform. 
+
 ## Course Goals
 Goal: The goal of this course is for all cadets enrolled in the course to develop the ability to analyze, understand and design discrete-time signals and systems and appreciate the role digital signal processing (DSP) plays in modern electronic systems.
 
@@ -19,6 +22,21 @@ Cadets shall be able to:
 
 - Present to an audience in a professional manner well-organized and thoughtful oral or written solutions to various DSP problems, projects, and/or overviews of current DSP topics
 
+
+## Textbooks
+**Required:**
+By lesson 1, each student must have their own copy of:
+
+- Digital Signal Processing, A Practical Approach, 2nd Ed, E. Ifeachor and B. Jervis, Prentice Hall, 2002.
+ 
+## Required Software
+
+In addition to the text, each student must have their own copy of and be familiar with the following software:
+
+- MATLAB, 2014a or later
+- Filter Design Toolbox
+
+You cannot work through many of the ECE 434 assignments if you don't have this software!  
 
 ## Course Prerequisites
 - The student must have satisfactorily completed ECE 333 or have permission from the ECE 434 Course Director.
@@ -69,21 +87,6 @@ Electrical and Computer Engineering courses are contract graded using the follow
 | 90 <= A- < 93   | 83 <= B < 87   | 73 <= C < 77    | 0 <= F < 60   | 
 |                 | 80 <= B- < 83  | 70 <= C- < 73   |               |
 
-
-## Textbooks
-**Required:**
-By lesson 1, each student must have their own copy of:
-
-- Digital Signal Processing, A Practical Approach, 2nd Ed, E. Ifeachor and B. Jervis, Prentice Hall, 2002.
- 
-## Required Software
-
-In addition to the text, each student must have their own copy of and be familiar with the following software:
-
-- MATLAB, 2014a or later
-- Filter Design Toolbox
-
-You cannot work through many of the ECE 434 assignments if you don't have this software!  
 
 ## Extra Instruction (EI)
 
