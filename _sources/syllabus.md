@@ -4,6 +4,17 @@
 
 Welcome to ECE 434!   This course will introduce the student to the fundamentals of discrete-time signals and systems and use specific applications of digital signal processing to demonstrate these principles. The use of MATLAB is emphasized.
 
+## Course Identification
+
+|  |  | 
+| :--- | :--- | 
+| **Department** | Department of Electrical and Computer Engineering | 
+| **Course Numnber** | ECE 434 |
+| **Course Title** | Digital Signal Processing |
+| **Term** | Fall 2027 |
+| **Prerequisites** | ECE 333 |
+| **Co-requisites** | None |
+
 ## Course Description
 A course in digital signal processing. Topics include classical solutions to linear difference equations, the z-transform, digital filter design, quantization effects of Analog-to-Digital and Digital-to-Analog converters, frequency analysis of decimation and interpolation, discrete Fourier transform, and the fast Fourier transform. 
 
