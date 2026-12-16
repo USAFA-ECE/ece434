@@ -1,5 +1,7 @@
 # 🚩 Syllabus
 
+[Syllabus](ECE434-syllabus.pdf) <-- new format version
+
 Welcome to ECE 434!   This course will introduce the student to the fundamentals of discrete-time signals and systems and use specific applications of digital signal processing to demonstrate these principles. The use of MATLAB is emphasized.
 
 ## Course Goals
