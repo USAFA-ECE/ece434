@@ -46,12 +46,12 @@ This schedule is subject to change as appropriate.
 | 30 | CPX2 Lab Time | <ul><li>[CPX2 assignment](assignment/CPX2.md) (due Taps lesson M31)</li></ul> |   | 
 | 31 | Multirate DSP<ul><li>upsample</li><li>downsample</li><li>interpolate</li><li>decimate</li></ul> | <ul><li>read I&J 9.1, 9.2 (U)</li><li>[efficient up and downsampling](efficientupanddownsampling.pdf)</li><li>[lesson29.m](handouts/lesson29.m)</li><li>[upsample_demo.m](handouts/upsample_demo.m)</li><li>[upsample_demo.py](handouts/upsample_demo.py)</li><li>[GR2_equations](handouts/GR2_equations.pdf)</li><li>see Teams for lesson slide</li></ul> | <ul><li>CPH15 due 0800</li><li>CPX2 due Taps</li></ul> |
 | 32 | GR2 | [GR2_equations](handouts/GR2_equations.pdf) | GR2 |  
-| 33 | Final Project: Radar/Sonar Intro | <ul><li>[Read Final Project Assignment, etc](assignment/finalproject_stages1_5.md) (U)</li><li>[sound demo](https://phet.colorado.edu/en/simulations/sound-waves/about) (S)</li></ul> | <ul><li>Start Final Project</li><li>stages 1-5 due taps lesson M37 | — |
-| 34 | Final Project: <ul><li>Phased Arrays</li><li>BeamForming</li><li>Sonar Stages 1–5</li></ul> | [Final Project Stages 1-5](assignment/finalproject_stages1_5.md)  (U) | CPH14a | — |
-| 35 | Final Project: Lab Time | — | CPH14b | — |
-| 36 | <ul><li>Final Project: Lab Time</li><li>pop-quiz</li></ul> | — | — | — | 
-| 37 | Final Project: Lab Time | — | stages 1–5 due COB taps M37 | [Final Project Stages 1-5](assignment/finalproject_stages1_5.md) | 
-| 38 | Discuss Sonar Stages 6–11 | [Final Project Stages 6-11](assignment/finalproject_stages6_11.md) | <ul><li>CPH16a</li><li>stages 6-11 due taps, sunday, Dec 6 </li></ul> | — | 
-| 39 | Final Project: Lab Time | <li>Final Project stages 6–11 due taps, Sunday, Dec 6</li> | CPH16b | [Final Project Stages 6-11](assignment/finalproject_stages6_11.md) |
+| 33 | Final Project: Radar/Sonar Intro | <ul><li>[Read CPX3 Assignment, etc](assignment/finalproject_stages1_5.md) (U)</li><li>[sound demo](https://phet.colorado.edu/en/simulations/sound-waves/about) (S)</li></ul> |   |
+| 34 | CPX3: <ul><li>Phased Arrays</li><li>BeamForming</li><li>Sonar Stages 1–5</li></ul> | [CPX3 Stages 1-5](assignment/finalproject_stages1_5.md)  (U) | CPH14a | — |
+| 35 | CPX3: Lab Time | — | CPH14b | — |
+| 36 | <ul><li>CPX3: Lab Time</li><li>pop-quiz</li></ul> | — | — | — | 
+| 37 | CPX3: Lab Time | — | stages 1–5 due COB taps M37 | [CPX3 Stages 1-5](assignment/finalproject_stages1_5.md) | 
+| 38 | Discuss CPX3 Stages 6–11 | [CPX3 Stages 6-11](assignment/finalproject_stages6_11.md) | <ul><li>CPH16a</li><li>stages 6-11 due taps, sunday, Dec 6 </li></ul> | — | 
+| 39 | CPX3: Lab Time | <li>CPX3 stages 6–11 due taps, Sunday, Dec 6</li> | CPH16b | [CPX3 Stages 6-11](assignment/finalproject_stages6_11.md) |
 | 40 | <ul><li>Lab time</li><li>Work on Presentation</li></ul> | — | — | — | 
-| 41 | Final Project: Team Presentations | — | Peer Eval due taps (on blackboard) | [Presentation Grading Criteria](assignment/Final_presentation_grading_criteria.pdf) |
+| 41 | CPX3: Team Presentations | — | Peer Eval due taps (on blackboard) | [Presentation Grading Criteria](assignment/Final_presentation_grading_criteria.pdf) |
