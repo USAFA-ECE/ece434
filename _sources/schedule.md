@@ -54,4 +54,4 @@ This schedule is subject to change as appropriate.
 | 38 | Discuss CPX3 Stages 6–11 | [CPX3 Stages 6-11](assignment/finalproject_stages6_11.md)  | CPH16a due 0800  | 
 | 39 | CPX3: Lab Time | [CPX3 Stages 6-11](assignment/finalproject_stages6_11.md) | CPH16b due 0800 |
 | 40 | CPX3:<ul><li>Lab time</li><li>Industrial Espionage</li><li>Work on Presentation</li></ul> | [CPX3 Stages 6-11](assignment/finalproject_stages6_11.md)  |  stages 1–5 due taps night before??? |  
-| 41 | CPX3: Team Presentations | — | [Presentation Grading Criteria](assignment/Final_presentation_grading_criteria.pdf)  | <ul><li>Presentation Slides due 0800 </li><li>Peer Eval due taps (on blackboard) </li></ul> |
+| 41 | CPX3: Team Presentations | [Presentation Grading Criteria](assignment/Final_presentation_grading_criteria.pdf)  | <ul><li>Presentation Slides due 0800 </li><li>Peer Eval due taps (on blackboard) </li></ul> |
