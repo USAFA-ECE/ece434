@@ -46,8 +46,8 @@ This schedule is subject to change as appropriate.
 | 30 | CPX2 Lab Time | <ul><li>[CPX2 assignment](assignment/CPX2.md) (due Taps lesson M31)</li></ul> |   | 
 | 31 | Multirate DSP<ul><li>upsample</li><li>downsample</li><li>interpolate</li><li>decimate</li></ul> | <ul><li>read I&J 9.1, 9.2 (U)</li><li>[efficient up and downsampling](efficientupanddownsampling.pdf)</li><li>[lesson29.m](handouts/lesson29.m)</li><li>[upsample_demo.m](handouts/upsample_demo.m)</li><li>[upsample_demo.py](handouts/upsample_demo.py)</li><li>[GR2_equations](handouts/GR2_equations.pdf)</li><li>see Teams for lesson slide</li></ul> | <ul><li>CPH15 due 0800</li><li>CPX2 due Taps</li></ul> |
 | 32 | GR2 | [GR2_equations](handouts/GR2_equations.pdf) | GR2 |  
-| 33 | Final Project: Radar/Sonar Intro | <ul><li>[Read CPX3 Assignment, etc](assignment/finalproject_stages1_5.md) (U)</li><li>[sound demo](https://phet.colorado.edu/en/simulations/sound-waves/about) (S)</li></ul> |   |
-| 34 | CPX3: <ul><li>Phased Arrays</li><li>BeamForming</li><li>Sonar Stages 1–5</li></ul> | [CPX3 Stages 1-5](assignment/finalproject_stages1_5.md)  (U) | CPH14a | — |
+| 33 | CPX3: Radar/Sonar Intro | <ul><li>[Read CPX3 Assignment, etc](assignment/finalproject_stages1_5.md) (U)</li><li>[sound demo](https://phet.colorado.edu/en/simulations/sound-waves/about) (S)</li></ul> |   |
+| 34 | CPX3: <ul><li>Phased Arrays</li><li>BeamForming</li><li>Stages 1–5</li></ul> | [CPX3 Stages 1-5](assignment/finalproject_stages1_5.md)  (U) | CPH14a due 0800 | 
 | 35 | CPX3: Lab Time | — | CPH14b | — |
 | 36 | <ul><li>CPX3: Lab Time</li><li>pop-quiz</li></ul> | — | — | — | 
 | 37 | CPX3: Lab Time | — | stages 1–5 due COB taps M37 | [CPX3 Stages 1-5](assignment/finalproject_stages1_5.md) | 
