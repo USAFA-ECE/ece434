@@ -48,10 +48,10 @@ This schedule is subject to change as appropriate.
 | 32 | GR2 | [GR2_equations](handouts/GR2_equations.pdf) | GR2 |  
 | 33 | CPX3: Radar/Sonar Intro | <ul><li>[Read CPX3 Assignment, etc](assignment/finalproject_stages1_5.md) (U)</li><li>[sound demo](https://phet.colorado.edu/en/simulations/sound-waves/about) (S)</li></ul> |   |
 | 34 | CPX3: <ul><li>Phased Arrays</li><li>BeamForming</li><li>Stages 1–5</li></ul> | [CPX3 Stages 1-5](assignment/finalproject_stages1_5.md)  (U) | CPH14a due 0800 | 
-| 35 | CPX3: Lab Time |  | CPH14b due 0800 | 
-| 36 | CPX3: Lab Time |   | Quiz |
-| 37 | CPX3: Lab Time |  [CPX3 Stages 1-5](assignment/finalproject_stages1_5.md) | stages 1–5 due taps M37 |   
-| 38 | Discuss CPX3 Stages 6–11 | [CPX3 Stages 6-11](assignment/finalproject_stages6_11.md) | <ul><li>CPH16a</li><li>stages 6-11 due taps, sunday, Dec 6 </li></ul> | — | 
-| 39 | CPX3: Lab Time | <li>CPX3 stages 6–11 due taps, Sunday, Dec 6</li> | CPH16b | [CPX3 Stages 6-11](assignment/finalproject_stages6_11.md) |
+| 35 | CPX3: Lab Time | [CPX3 Stages 1-5](assignment/finalproject_stages1_5.md) | CPH14b due 0800 | 
+| 36 | CPX3: Lab Time | [CPX3 Stages 1-5](assignment/finalproject_stages1_5.md) | Quiz |
+| 37 | CPX3: Lab Time | [CPX3 Stages 1-5](assignment/finalproject_stages1_5.md) | stages 1–5 due taps M37 |   
+| 38 | Discuss CPX3 Stages 6–11 | [CPX3 Stages 6-11](assignment/finalproject_stages6_11.md)  |   | 
+| 39 | CPX3: Lab Time | [CPX3 Stages 6-11](assignment/finalproject_stages6_11.md) | CPH16b due 0800 |
 | 40 | <ul><li>Lab time</li><li>Work on Presentation</li></ul> | — | — | — | 
 | 41 | CPX3: Team Presentations | — | Peer Eval due taps (on blackboard) | [Presentation Grading Criteria](assignment/Final_presentation_grading_criteria.pdf) |
