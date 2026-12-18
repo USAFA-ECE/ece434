@@ -48,7 +48,7 @@ This schedule is subject to change as appropriate.
 | 32 | GR2 | [GR2_equations](handouts/GR2_equations.pdf) | GR2 |  
 | 33 | CPX3: Radar/Sonar Intro | <ul><li>[Read CPX3 Assignment, etc](assignment/finalproject_stages1_5.md) (U)</li><li>[sound demo](https://phet.colorado.edu/en/simulations/sound-waves/about) (S)</li></ul> |   |
 | 34 | CPX3: <ul><li>Phased Arrays</li><li>BeamForming</li><li>Stages 1–5</li></ul> | [CPX3 Stages 1-5](assignment/finalproject_stages1_5.md)  (U) | CPH14a due 0800 | 
-| 35 | CPX3: Lab Time | — | CPH14b | — |
+| 35 | CPX3: Lab Time |  | CPH14b due 0800 | 
 | 36 | <ul><li>CPX3: Lab Time</li><li>pop-quiz</li></ul> | — | — | — | 
 | 37 | CPX3: Lab Time | — | stages 1–5 due COB taps M37 | [CPX3 Stages 1-5](assignment/finalproject_stages1_5.md) | 
 | 38 | Discuss CPX3 Stages 6–11 | [CPX3 Stages 6-11](assignment/finalproject_stages6_11.md) | <ul><li>CPH16a</li><li>stages 6-11 due taps, sunday, Dec 6 </li></ul> | — | 
