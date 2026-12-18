@@ -50,8 +50,8 @@ This schedule is subject to change as appropriate.
 | 34 | CPX3: <ul><li>Phased Arrays</li><li>BeamForming</li><li>Stages 1–5</li></ul> | [CPX3 Stages 1-5](assignment/finalproject_stages1_5.md)  (U) | CPH14a due 0800 | 
 | 35 | CPX3: Lab Time | [CPX3 Stages 1-5](assignment/finalproject_stages1_5.md) | CPH14b due 0800 | 
 | 36 | CPX3: Lab Time | [CPX3 Stages 1-5](assignment/finalproject_stages1_5.md) | Quiz |
-| 37 | CPX3: Lab Time | [CPX3 Stages 1-5](assignment/finalproject_stages1_5.md) | stages 1–5 due taps M37 |   
-| 38 | Discuss CPX3 Stages 6–11 | [CPX3 Stages 6-11](assignment/finalproject_stages6_11.md)  |   | 
+| 37 | CPX3: Lab Time | [CPX3 Stages 1-5](assignment/finalproject_stages1_5.md) | stages 1–5 due taps |   
+| 38 | Discuss CPX3 Stages 6–11 | [CPX3 Stages 6-11](assignment/finalproject_stages6_11.md)  | CPH16a due 0800  | 
 | 39 | CPX3: Lab Time | [CPX3 Stages 6-11](assignment/finalproject_stages6_11.md) | CPH16b due 0800 |
-| 40 | <ul><li>Lab time</li><li>Work on Presentation</li></ul> | — | — | — | 
-| 41 | CPX3: Team Presentations | — | Peer Eval due taps (on blackboard) | [Presentation Grading Criteria](assignment/Final_presentation_grading_criteria.pdf) |
+| 40 | CPX3:<ul><li>Lab time</li><li>Industrial Espionage</li><li>Work on Presentation</li></ul> | [CPX3 Stages 6-11](assignment/finalproject_stages6_11.md)  |  stages 1–5 due taps night before??? |  
+| 41 | CPX3: Team Presentations | — | [Presentation Grading Criteria](assignment/Final_presentation_grading_criteria.pdf)  | <ul><li>Presentation Slides due 0800 </li><li>Peer Eval due taps (on blackboard) </li></ul> |
